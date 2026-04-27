@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Articles - Tech Horizons</title>
+  <!-- Shared stylesheet — see styles.css -->
+  <!-- Article card layout inspired by a common CSS card pattern:
+       https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Grids -->
+  <!-- Images sourced from Unsplash (free-to-use license): https://unsplash.com -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===================== HEADER / NAV ===================== -->
+  <header>
+    <div class="container topbar">
+      <a class="logo" href="index.html">Tech Horizons</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        Menu
+      </button>
+      <nav id="primary-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="articles.html" class="active">Articles</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===================== HERO ===================== -->
+    <section class="article-hero">
+      <div class="container">
+        <p class="hero-badge">In-Depth Coverage</p>
+        <h1>Tech Articles &amp; <em>Analysis</em></h1>
+        <p>
+          Dive deeper into the technologies reshaping our world. Our articles break down
+          <strong>complex concepts</strong> into clear, accessible insights for every reader.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== ARTICLE GRID ===================== -->
+    <section class="section" id="ai">
+      <div class="container">
+        <p class="section-label">Browse Articles</p>
+        <h2>Latest Reads</h2>
+        <p class="section-intro">
+          Explore <strong>expert analysis</strong> across five core technology sectors.
+          Each article is designed to be informative, concise, and <em>jargon-free</em>.
+        </p>
+
+        <div class="card-grid">
+
+          <!-- Article 1 -->
+          <article class="article-card" id="ai">
+            <!-- Image: AI / neural network — Unsplash free-to-use photo -->
+            <img
+              src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=800&q=80"
+              alt="Glowing blue neural network representing artificial intelligence"
+              width="400"
+              height="200"
+              loading="lazy"
+            >
+            <div class="article-card-body">
+              <span class="tag">Artificial Intelligence</span>
+              <h3>How Large Language Models Are Rewriting the Rules</h3>
+              <p>
+                <strong>Large language models</strong> like <abbr title="Generative Pre-trained Transformer">GPT</abbr>-class systems
+                have moved from research labs into everyday productivity tools. We examine how they work,
+                where they <em>excel</em>, and the risks that demand careful governance.
+              </p>
+              <p class="article-meta">April 2026 &middot; 6 min read</p>
+            </div>
+          </article>
+
+          <!-- Article 2 -->
+          <article class="article-card" id="quantum">
+            <!-- Image: Quantum / abstract technology — Unsplash free-to-use photo -->
+            <img
+              src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&fit=crop&w=800&q=80"
+              alt="Abstract representation of quantum computing with glowing circuits"
+              width="400"
+              height="200"
+              loading="lazy"
+            >
+            <div class="article-card-body">
+              <span class="tag">Quantum Computing</span>
+              <h3>Quantum Supremacy: Fact, Fiction, and What Comes Next</h3>
+              <p>
+                The term <em>&ldquo;quantum supremacy&rdquo;</em> grabbed headlines when Google claimed to achieve it
+                in 2019. But what does it <strong>actually mean</strong> for businesses, encryption, and
+                scientific research in 2026?
+              </p>
+              <p class="article-meta">March 2026 &middot; 8 min read</p>
+            </div>
+          </article>
+
+          <!-- Article 3 -->
+          <article class="article-card" id="blockchain">
+            <!-- Image: Blockchain / crypto — Unsplash free-to-use photo -->
+            <img
+              src="https://images.unsplash.com/photo-1639762681485-074b7f938ba0?auto=format&fit=crop&w=800&q=80"
+              alt="Digital blocks connected in a chain representing blockchain technology"
+              width="400"
+              height="200"
+              loading="lazy"
+            >
+            <div class="article-card-body">
+              <span class="tag">Blockchain</span>
+              <h3>Beyond Crypto: Real-World Uses of Distributed Ledgers</h3>
+              <p>
+                Blockchain is <strong>far more than cryptocurrency</strong>. From supply chain
+                transparency to <em>tamper-proof medical records</em>, distributed ledger technology
+                is quietly transforming industries from finance to logistics.
+              </p>
+              <p class="article-meta">February 2026 &middot; 7 min read</p>
+            </div>
+          </article>
+
+          <!-- Article 4 -->
+          <article class="article-card">
+            <!-- Image: AR / mixed reality — Unsplash free-to-use photo -->
+            <img
+              src="https://images.unsplash.com/photo-1592478411213-6153e4ebc07d?auto=format&fit=crop&w=800&q=80"
+              alt="Person wearing augmented reality headset in a modern workspace"
+              width="400"
+              height="200"
+              loading="lazy"
+            >
+            <div class="article-card-body">
+              <span class="tag">Augmented Reality</span>
+              <h3>AR in the Workplace: Training, Design, and Remote Collaboration</h3>
+              <p>
+                <abbr title="Augmented Reality">AR</abbr> headsets are moving from gaming novelties to
+                <strong>essential workplace tools</strong>. Surgeons rehearse procedures, engineers
+                inspect virtual prototypes, and remote teams <em>collaborate in shared virtual spaces</em>.
+              </p>
+              <p class="article-meta">January 2026 &middot; 5 min read</p>
+            </div>
+          </article>
+
+          <!-- Article 5 -->
+          <article class="article-card">
+            <!-- Image: Smart city / IoT — Unsplash free-to-use photo -->
+            <img
+              src="https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?auto=format&fit=crop&w=800&q=80"
+              alt="Glowing smart city aerial view at night"
+              width="400"
+              height="200"
+              loading="lazy"
+            >
+            <div class="article-card-body">
+              <span class="tag">Internet of Things</span>
+              <h3>Smart Cities 2026: Data, Sensors, and Urban Efficiency</h3>
+              <p>
+                <strong>Millions of sensors</strong> now monitor traffic, air quality, energy grids,
+                and emergency services in real time. Discover how cities are leveraging <em>IoT data</em>
+                to cut emissions and improve quality of life.
+              </p>
+              <p class="article-meta">December 2025 &middot; 9 min read</p>
+            </div>
+          </article>
+
+          <!-- Article 6 -->
+          <article class="article-card">
+            <!-- Image: Cybersecurity / security — Unsplash free-to-use photo -->
+            <img
+              src="https://images.unsplash.com/photo-1614064641938-3bbee52942c7?auto=format&fit=crop&w=800&q=80"
+              alt="Digital lock and shield representing cybersecurity concepts"
+              width="400"
+              height="200"
+              loading="lazy"
+            >
+            <div class="article-card-body">
+              <span class="tag">Cybersecurity</span>
+              <h3>The AI Security Paradox: Defender and Attacker</h3>
+              <p>
+                AI is simultaneously the <strong>most powerful tool</strong> for detecting threats and
+                the <em>most dangerous weapon</em> in a hacker&rsquo;s arsenal. We unpack this paradox
+                and what it means for cybersecurity professionals today.
+              </p>
+              <p class="article-meta">November 2025 &middot; 7 min read</p>
+            </div>
+          </article>
+
+        </div><!-- /card-grid -->
+      </div>
+    </section>
+
+    <!-- ===================== NEWSLETTER CTA ===================== -->
+    <section class="section about">
+      <div class="container" style="text-align:center; max-width: 640px; margin: 0 auto;">
+        <p class="section-label">Stay Current</p>
+        <h2>Never Miss an Article</h2>
+        <p style="color: var(--muted); margin-bottom: 24px;">
+          Sign up for the <strong>Tech Horizons newsletter</strong> and get the latest analysis
+          delivered to your inbox. <em>No spam, unsubscribe any time.</em>
+        </p>
+        <a class="btn btn-primary" href="contact.html">Subscribe Now</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a class="logo" href="index.html">Tech Horizons</a>
+          <p>A student web project exploring innovations shaping our digital future.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="articles.html">Articles</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Topics</h4>
+          <ul>
+            <li><a href="#ai">Artificial Intelligence</a></li>
+            <li><a href="#quantum">Quantum Computing</a></li>
+            <li><a href="#blockchain">Blockchain</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Tech Horizons. All rights reserved.</span>
+        <span>Student project &mdash; for educational purposes.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive feature patterns adapted from MDN examples:
+       https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API -->
+  <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact &amp; Newsletter - Tech Horizons</title>
+  <!-- Shared stylesheet — see styles.css -->
+  <!-- HTML form structure guidance sourced from MDN Web Docs:
+       https://developer.mozilla.org/en-US/docs/Learn/Forms/How_to_structure_a_web_form -->
+  <!-- Radio/checkbox styling pattern adapted from:
+       https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/radio -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===================== HEADER / NAV ===================== -->
+  <header>
+    <div class="container topbar">
+      <a class="logo" href="index.html">Tech Horizons</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        Menu
+      </button>
+      <nav id="primary-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="articles.html">Articles</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===================== HERO ===================== -->
+    <section class="contact-hero">
+      <div class="container">
+        <p class="hero-badge">Get Connected</p>
+        <h1>Contact &amp; <em>Newsletter</em></h1>
+        <p>
+          Have a question, suggestion, or just want to stay informed? Fill out the form below to
+          <strong>reach our editorial team</strong> or subscribe to the Tech Horizons newsletter.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT LAYOUT ===================== -->
+    <section class="section">
+      <div class="container">
+        <div class="contact-layout">
+
+          <!-- LEFT: Contact Info Panel -->
+          <aside class="contact-info">
+            <h2>Get in Touch</h2>
+            <p>
+              We&rsquo;re a small student-run editorial team passionate about making technology
+              <strong>accessible</strong> and <em>interesting</em> for everyone.
+            </p>
+
+            <div class="info-item">
+              <span class="info-icon">📧</span>
+              <div class="info-text">
+                <strong>Email</strong>
+                <span>editorial@techhorizons.example</span>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <span class="info-icon">🌐</span>
+              <div class="info-text">
+                <strong>Website</strong>
+                <span>techhorizons.sotd.us</span>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <span class="info-icon">📅</span>
+              <div class="info-text">
+                <strong>Response Time</strong>
+                <span>We typically respond within <em>2 business days</em></span>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <span class="info-icon">📰</span>
+              <div class="info-text">
+                <strong>Newsletter</strong>
+                <span>Published <strong>weekly</strong> every Monday morning</span>
+              </div>
+            </div>
+
+            <!-- Decorative quick-links -->
+            <hr class="form-divider">
+            <p style="font-size:0.88rem; color: var(--muted); margin-bottom: 14px;">
+              Looking for something specific?
+            </p>
+            <ul style="list-style:none; display:flex; flex-direction:column; gap:8px;">
+              <li><a href="index.html" style="color:var(--brand); font-weight:600; text-decoration:none;">← Back to Home</a></li>
+              <li><a href="articles.html" style="color:var(--brand); font-weight:600; text-decoration:none;">📖 Read Articles</a></li>
+            </ul>
+          </aside>
+
+          <!-- RIGHT: HTML Form -->
+          <div class="form-card">
+            <h2>Newsletter &amp; Contact Form</h2>
+            <p>Fields marked with <span style="color:var(--danger); font-weight:700;">*</span> are required.</p>
+
+            <!--
+              NOTE: This form uses the POST method as a best practice for submitting
+              personal data. In a production environment it would connect to a server-side
+              handler or a service like Formspree. For this student project the action
+              is left empty so the form demonstrates client-side validation only.
+            -->
+            <form id="contact-form" action="#" method="POST" novalidate>
+
+              <!-- ── Row 1: Name & Email ── -->
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="full-name">
+                    Full Name <span class="required-star">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="full-name"
+                    name="full_name"
+                    placeholder="e.g. Jane Smith"
+                    required
+                    minlength="2"
+                    maxlength="80"
+                    autocomplete="name"
+                  >
+                </div>
+
+                <div class="form-group">
+                  <label for="email">
+                    Email Address <span class="required-star">*</span>
+                  </label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="you@example.com"
+                    required
+                    autocomplete="email"
+                  >
+                </div>
+              </div>
+
+              <!-- ── Password (Create account alongside subscription) ── -->
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="password">
+                    Create a Password <span class="required-star">*</span>
+                  </label>
+                  <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    placeholder="At least 8 characters"
+                    required
+                    minlength="8"
+                    autocomplete="new-password"
+                  >
+                  <p class="form-hint">Used to manage your subscription preferences later.</p>
+                </div>
+
+                <div class="form-group">
+                  <label for="confirm-password">
+                    Confirm Password <span class="required-star">*</span>
+                  </label>
+                  <input
+                    type="password"
+                    id="confirm-password"
+                    name="confirm_password"
+                    placeholder="Repeat your password"
+                    required
+                    minlength="8"
+                    autocomplete="new-password"
+                  >
+                </div>
+              </div>
+
+              <hr class="form-divider">
+
+              <!-- ── Newsletter Frequency (Radio Buttons) ── -->
+              <div class="form-group">
+                <label>How often would you like updates? <span class="required-star">*</span></label>
+                <div class="radio-group inline" role="radiogroup" aria-label="Newsletter frequency">
+                  <label class="radio-option">
+                    <input type="radio" name="frequency" value="daily" required>
+                    Daily Digest
+                  </label>
+                  <label class="radio-option">
+                    <input type="radio" name="frequency" value="weekly" checked>
+                    Weekly Roundup
+                  </label>
+                  <label class="radio-option">
+                    <input type="radio" name="frequency" value="monthly">
+                    Monthly Summary
+                  </label>
+                  <label class="radio-option">
+                    <input type="radio" name="frequency" value="breaking">
+                    Breaking News Only
+                  </label>
+                </div>
+              </div>
+
+              <!-- ── Topics of Interest (Checkboxes) ── -->
+              <div class="form-group">
+                <label>Topics of interest <span class="required-star">*</span></label>
+                <p class="form-hint" style="margin-bottom:10px;">Select all that apply.</p>
+                <div class="checkbox-group inline" role="group" aria-label="Topics of interest">
+                  <label class="checkbox-option">
+                    <input type="checkbox" name="topics" value="ai" checked>
+                    🤖 Artificial Intelligence
+                  </label>
+                  <label class="checkbox-option">
+                    <input type="checkbox" name="topics" value="quantum">
+                    ⚛️ Quantum Computing
+                  </label>
+                  <label class="checkbox-option">
+                    <input type="checkbox" name="topics" value="blockchain">
+                    🔗 Blockchain
+                  </label>
+                  <label class="checkbox-option">
+                    <input type="checkbox" name="topics" value="ar">
+                    🥽 Augmented Reality
+                  </label>
+                  <label class="checkbox-option">
+                    <input type="checkbox" name="topics" value="iot">
+                    🌐 Internet of Things
+                  </label>
+                  <label class="checkbox-option">
+                    <input type="checkbox" name="topics" value="security">
+                    🔒 Cybersecurity
+                  </label>
+                </div>
+              </div>
+
+              <!-- ── Experience Level (Select Dropdown) ── -->
+              <div class="form-group">
+                <label for="experience">Your technical background</label>
+                <select id="experience" name="experience">
+                  <option value="" disabled selected>— Select your level —</option>
+                  <option value="beginner">Beginner — curious newcomer</option>
+                  <option value="intermediate">Intermediate — comfortable with tech concepts</option>
+                  <option value="advanced">Advanced — industry professional</option>
+                  <option value="researcher">Researcher / Academic</option>
+                </select>
+              </div>
+
+              <hr class="form-divider">
+
+              <!-- ── Message / Subject (Textarea) ── -->
+              <div class="form-group">
+                <label for="message">Message or question <span class="required-star">*</span></label>
+                <textarea
+                  id="message"
+                  name="message"
+                  placeholder="Tell us what you're curious about, or ask a question about our content…"
+                  required
+                  minlength="10"
+                  maxlength="1000"
+                ></textarea>
+                <p class="form-hint">Maximum 1,000 characters.</p>
+              </div>
+
+              <!-- ── Terms Checkbox ── -->
+              <div class="form-group">
+                <label class="checkbox-option" style="align-items: flex-start; gap:10px;">
+                  <input
+                    type="checkbox"
+                    name="agree_terms"
+                    value="yes"
+                    required
+                    style="margin-top:3px;"
+                  >
+                  <span>
+                    I agree to receive emails from Tech Horizons and understand I can
+                    <em>unsubscribe at any time</em>. <strong>No spam, ever.</strong>
+                    <span class="required-star">*</span>
+                  </span>
+                </label>
+              </div>
+
+              <!-- ── Submit Row ── -->
+              <div class="form-progress" aria-hidden="true">
+                <div class="form-progress-bar" id="form-progress-bar"></div>
+              </div>
+              <p class="form-hint" id="form-progress-text">Form completion: 0%</p>
+
+              <div class="form-submit-row">
+                <button type="submit" class="btn btn-primary">Send &amp; Subscribe</button>
+                <span class="privacy-note">🔒 Your data is kept private and never sold.</span>
+              </div>
+
+            </form>
+          </div><!-- /form-card -->
+
+        </div><!-- /contact-layout -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a class="logo" href="index.html">Tech Horizons</a>
+          <p>A student web project exploring innovations shaping our digital future.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="articles.html">Articles</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Topics</h4>
+          <ul>
+            <li><a href="articles.html#ai">Artificial Intelligence</a></li>
+            <li><a href="articles.html#quantum">Quantum Computing</a></li>
+            <li><a href="articles.html#blockchain">Blockchain</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Tech Horizons. All rights reserved.</span>
+        <span>Student project &mdash; for educational purposes.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive feature patterns adapted from MDN examples:
+       https://developer.mozilla.org/en-US/docs/Learn/Forms/Form_validation
+       https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API -->
+  <script src="script.js"></script>
+
+</body>
+</html>

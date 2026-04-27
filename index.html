@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tech Horizons - Innovations in Technology</title>
+  <!-- Layout and section concepts adapted from user-provided assignment guidance. -->
+  <!-- Shared stylesheet moved to styles.css for Module 02 multi-page project. -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===================== HEADER / NAV ===================== -->
+  <header>
+    <div class="container topbar">
+      <a class="logo" href="index.html">Tech Horizons</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        Menu
+      </button>
+      <nav id="primary-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="articles.html">Articles</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero">
+      <div class="container">
+        <p class="hero-badge">Tech Horizons</p>
+        <h1>Shaping the <em>Future</em> of Technology</h1>
+        <p>
+          Welcome to a magazine-style look at <strong>breakthrough innovations</strong> changing how we live,
+          work, and create. Explore key trends across AI, quantum systems, blockchain, and immersive digital experiences.
+        </p>
+        <a class="btn btn-primary" href="#innovations">Explore Innovations</a>
+        &nbsp;
+        <a class="btn btn-outline" href="articles.html" style="color:#fff;border-color:rgba(255,255,255,0.55);">Read Articles</a>
+      </div>
+    </section>
+
+    <!-- ===================== STAT BAR ===================== -->
+    <section aria-label="Site statistics">
+      <div class="container">
+        <div class="stat-bar">
+          <div class="stat">
+            <span class="stat-number">5</span>
+            <span class="stat-label">Tech Sectors Covered</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">12</span>
+            <span class="stat-label">In-Depth Articles</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">2026</span>
+            <span class="stat-label">Latest Insights</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">3</span>
+            <span class="stat-label">Site Pages</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== INNOVATIONS ===================== -->
+    <section class="section" id="innovations">
+      <div class="container">
+        <p class="section-label">Core Topics</p>
+        <h2>Innovations</h2>
+        <p class="section-intro">
+          Five <strong>high-impact fields</strong> are accelerating the next wave of global transformation.
+          Each area represents a convergence of research, investment, and real-world deployment.
+        </p>
+
+        <div class="card-grid">
+
+          <article class="card">
+            <div class="card-icon">🤖</div>
+            <span class="tag">AI &amp; Machine Learning</span>
+            <h3>Artificial Intelligence</h3>
+            <p>
+              AI is <em>automating workflows</em>, improving healthcare diagnostics, and powering
+              personalized digital services at an unprecedented scale.
+            </p>
+            <a class="learn-more" href="https://en.wikipedia.org/wiki/Artificial_intelligence" target="_blank" rel="noopener noreferrer">Learn More</a>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">⚛️</div>
+            <span class="tag">Computing</span>
+            <h3>Quantum Computing</h3>
+            <p>
+              Quantum systems promise <strong>breakthroughs in optimization</strong>, chemistry simulation,
+              and next-generation secure communications.
+            </p>
+            <a class="learn-more" href="https://en.wikipedia.org/wiki/Quantum_computing" target="_blank" rel="noopener noreferrer">Learn More</a>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">🔗</div>
+            <span class="tag">Decentralization</span>
+            <h3>Blockchain</h3>
+            <p>
+              Distributed ledgers increase <em>transparency and trust</em> for payments, smart contracts,
+              and verifiable digital identity systems.
+            </p>
+            <a class="learn-more" href="https://en.wikipedia.org/wiki/Blockchain" target="_blank" rel="noopener noreferrer">Learn More</a>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">🥽</div>
+            <span class="tag">Immersive Tech</span>
+            <h3>Augmented Reality</h3>
+            <p>
+              AR overlays <strong>digital information onto the physical world</strong> enabling new experiences
+              in education, design, healthcare, and remote collaboration.
+            </p>
+            <a class="learn-more" href="https://en.wikipedia.org/wiki/Augmented_reality" target="_blank" rel="noopener noreferrer">Learn More</a>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">🌐</div>
+            <span class="tag">Connectivity</span>
+            <h3>Internet of Things</h3>
+            <p>
+              Connected devices create <em>smarter homes, cities, and factories</em> through real-time
+              sensor insights and automated decision-making.
+            </p>
+            <a class="learn-more" href="https://en.wikipedia.org/wiki/Internet_of_things" target="_blank" rel="noopener noreferrer">Learn More</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FEATURED TECH ===================== -->
+    <section class="section" id="featured">
+      <div class="container">
+        <p class="section-label">Spotlight</p>
+        <h2>Featured Tech</h2>
+        <p class="section-intro">This month, we spotlight <strong>Artificial Intelligence</strong> and its practical impact today.</p>
+
+        <div class="featured-wrap">
+          <!-- Image 1: AI visualization — sourced from Unsplash (free to use) https://unsplash.com/photos/a-computer-generated-image-of-a-brain-KmKZV8pso-s -->
+          <img
+            class="featured-image"
+            src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80"
+            alt="Digital interface representing artificial intelligence neural networks"
+            width="600"
+            height="400"
+          >
+
+          <article class="featured-text">
+            <h3>Artificial Intelligence in Daily Life</h3>
+            <p>
+              AI now supports <strong>recommendation engines</strong>, smart assistants, fraud detection,
+              <em>adaptive learning platforms</em>, and medical imaging analysis. As tools become more capable,
+              responsible design and transparent governance are essential to ensure trust, safety, and fairness.
+            </p>
+            <p>
+              Over the next decade, AI will likely become an <em>invisible layer</em> across most products
+              and services, helping people make better decisions and work more efficiently.
+            </p>
+            <a class="btn btn-outline" href="articles.html">Read Full Article</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== IoT SPOTLIGHT ===================== -->
+    <section class="section" id="iot">
+      <div class="container">
+        <p class="section-label">Also Trending</p>
+        <h2>The Connected World</h2>
+        <p class="section-intro">
+          The <abbr title="Internet of Things">IoT</abbr> ecosystem is expanding rapidly, linking
+          <strong>billions of devices</strong> across every industry vertical.
+        </p>
+
+        <div class="featured-wrap" style="grid-template-columns: 1fr 1.1fr;">
+          <article class="featured-text">
+            <h3>Smart Cities &amp; Infrastructure</h3>
+            <p>
+              From <em>intelligent traffic management</em> to automated utility grids, IoT sensors are
+              reshaping how cities operate. <strong>Real-time data</strong> helps reduce energy waste,
+              improve public safety, and make urban mobility more efficient.
+            </p>
+            <p>
+              Industry analysts estimate that <strong>over 75 billion devices</strong> will be connected
+              by 2030, generating enormous opportunities — and equally significant security challenges.
+            </p>
+            <a class="btn btn-outline" href="articles.html">Explore Articles</a>
+          </article>
+
+          <!-- Image 2: Smart city / connectivity — sourced from Unsplash (free to use) https://unsplash.com -->
+          <img
+            class="featured-image"
+            src="https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?auto=format&fit=crop&w=1200&q=80"
+            alt="Aerial view of a connected smart city at night with glowing network lines"
+            width="600"
+            height="400"
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FAQ ACCORDION ===================== -->
+    <section class="section" id="faq">
+      <div class="container">
+        <p class="section-label">Quick Answers</p>
+        <h2>Frequently Asked Questions</h2>
+        <p class="section-intro">
+          Click a question to expand details. This accordion uses semantic
+          <strong>HTML5 details/summary</strong> elements for accessibility and responsiveness.
+        </p>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>What topics does Tech Horizons cover?</summary>
+            <p>We focus on AI, quantum computing, blockchain, augmented reality, IoT, and cybersecurity trends.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How often are new articles published?</summary>
+            <p>New posts are added regularly, and the weekly newsletter highlights the latest updates every Monday.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can I suggest a topic for future coverage?</summary>
+            <p>Yes. Use the Contact page to submit ideas, and our editorial team reviews all requests.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="section about" id="about">
+      <div class="container">
+        <p class="section-label">About</p>
+        <h2>About This Site</h2>
+        <p>
+          <strong>Tech Horizons</strong> is a student web project designed to present emerging technologies
+          in a clear, engaging format. The goal is to help visitors quickly understand major trends while
+          practising clean <em>HTML5 structure</em>, semantic sections, and modern CSS layout techniques.
+        </p>
+        <p>
+          This site was built as part of a web development course, evolving across modules from a basic
+          semantic page to a <strong>multi-page interactive website</strong> with forms, navigation, and
+          a shared stylesheet.
+        </p>
+        <a class="btn btn-primary" href="contact.html">Get in Touch</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a class="logo" href="index.html">Tech Horizons</a>
+          <p>A student web project exploring innovations shaping our digital future.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="articles.html">Articles</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Topics</h4>
+          <ul>
+            <li><a href="articles.html#ai">Artificial Intelligence</a></li>
+            <li><a href="articles.html#quantum">Quantum Computing</a></li>
+            <li><a href="articles.html#blockchain">Blockchain</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Tech Horizons. All rights reserved.</span>
+        <span>Student project &mdash; for educational purposes.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive feature patterns adapted from MDN examples:
+       https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API
+       https://developer.mozilla.org/en-US/docs/Web/HTML/Element/details -->
+  <script src="script.js"></script>
+
+</body>
+</html>
